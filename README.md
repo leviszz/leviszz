@@ -4,7 +4,7 @@
 const levi = {
   name: "Leví Dias",
   role: "Frontend Developer → Fullstack",
-  location: "Sorocaba, Brasil 🇧🇷",
+  location: "Maynooth, Ireland 🇧🇷",
   stack: ["React", "JavaScript", "Tailwind CSS", "Node.js"],
   available: true
 }
