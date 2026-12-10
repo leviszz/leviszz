@@ -4,13 +4,11 @@
 public class Levi {
     String name     = "Leví Dias";
     String role     = "Software Developer";
-    String location = "Maynooth, Ireland 🇮🇪 · from Brazil 🇧🇷";
+    String location = "Maynooth, Ireland · from Brazil";
     String[] stack  = { "Java", "Spring Boot", "Python", "JavaScript", "React", "PostgreSQL" };
     boolean openToWork = true;
 }
 ```
-
-</div>
 
 ---
 
